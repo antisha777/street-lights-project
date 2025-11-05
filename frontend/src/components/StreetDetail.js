@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { api } from '../services/api';
-import LightControl from './LightControl';
-import SchedulePanel from './SchedulePanel';
+import { api } from '../services/api.js';
+import LightControl from './LightControl.js';
+import SchedulePanel from './SchedulePanel.js';
+import './StreetDetail.css';
 
 const StreetDetail = () => {
   const { streetId } = useParams();
